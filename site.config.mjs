@@ -40,10 +40,10 @@ export default {
      */
     locationType: 'office',
     address: {
-      streetAddress: null, // TODO: full address to be provided
+      streetAddress: '1 Sansome St',
       addressLocality: 'San Francisco',
       addressRegion: 'CA',
-      postalCode: null,
+      postalCode: '94104',
       addressCountry: 'US',
     },
     geo: null, // real coordinates of the office only
