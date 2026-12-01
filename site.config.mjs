@@ -15,7 +15,7 @@
 export default {
   site: {
     url: 'https://northlook.kevin-c4h.workers.dev', // no trailing slash — confirm after first Cloudflare deploy
-    googleSiteVerification: null, // Search Console HTML-tag "content" value
+    googleSiteVerification: 'yo0_0q9OguCU7gqLylQ3xm5yv17aGG3HT2sxLvFcncY', // Search Console HTML-tag "content" value
     locale: 'en_US',
     language: 'en-US',
   },
